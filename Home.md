@@ -1,9 +1,6 @@
 Welcome to the TeamAwesome wiki!
 
 
-# TeamAwesome
-To build Status API and service
-
 ##Deployment Steps:
 
 ###Git:
